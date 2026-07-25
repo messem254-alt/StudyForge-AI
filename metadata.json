@@ -1,0 +1,6 @@
+{
+  "name": "StudyForge AI",
+  "description": "Forge Better Learning with AI - AI-powered study workspace for university students featuring topic explanations, notes summarization, interactive quiz generation, study planning, and PDF analysis.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

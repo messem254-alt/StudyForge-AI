@@ -1,0 +1,61 @@
+{
+  "entities": {
+    "ai_history": {
+      "title": "AI History",
+      "description": "Log of generated AI study tools and responses",
+      "properties": {
+        "actionType": { "type": "string" },
+        "sourceType": { "type": "string" },
+        "fileName": { "type": "string" },
+        "response": { "type": "object" },
+        "timestamp": { "type": "string", "format": "date-time" }
+      },
+      "required": ["actionType", "timestamp"]
+    },
+    "quizzes": {
+      "title": "Quizzes",
+      "description": "Generated study quizzes",
+      "properties": {
+        "topic": { "type": "string" },
+        "numberOfQuestions": { "type": "number" },
+        "difficulty": { "type": "string" },
+        "generatedQuestions": { "type": "array" },
+        "timestamp": { "type": "string", "format": "date-time" }
+      },
+      "required": ["topic", "generatedQuestions", "timestamp"]
+    },
+    "study_plans": {
+      "title": "Study Plans",
+      "description": "Generated study plans",
+      "properties": {
+        "subjects": { "type": "string" },
+        "examDate": { "type": "string" },
+        "dailyStudyHours": { "type": "number" },
+        "prioritySubject": { "type": "string" },
+        "generatedPlan": { "type": "object" },
+        "timestamp": { "type": "string", "format": "date-time" }
+      },
+      "required": ["subjects", "generatedPlan", "timestamp"]
+    },
+    "uploaded_files": {
+      "title": "Uploaded Files Metadata",
+      "description": "Metadata for uploaded PDFs and documents",
+      "properties": {
+        "fileName": { "type": "string" },
+        "fileSize": { "type": "string" },
+        "pageCount": { "type": "number" },
+        "uploadTime": { "type": "string", "format": "date-time" }
+      },
+      "required": ["fileName", "uploadTime"]
+    },
+    "user_preferences": {
+      "title": "User Preferences",
+      "description": "User preferences and app settings",
+      "properties": {
+        "selectedTheme": { "type": "string" },
+        "explanationLevel": { "type": "string" },
+        "preferredQuizLength": { "type": "number" }
+      }
+    }
+  }
+}
