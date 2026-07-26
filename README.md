@@ -1,59 +1,48 @@
-# 📚 StudyForge AI
+# 🚀 StudyForge AI
 
-An AI-powered study assistant designed to help students learn smarter, organize study materials, and improve productivity. StudyForge AI uses Google Gemini AI to summarize notes, generate quizzes, answer questions, and create personalized study plans from uploaded learning materials.
-
----
-
-## 🚀 Live Demo
-
-🌐 **Live Website:**  
-https://6a657b0edaca1dcff9a1ae72--peppy-pastelito-01faef.netlify.app/
-
-📂 **GitHub Repository:**  
-https://github.com/messem254-alt/StudyForge-AI
+<p align="center">
+  <h3 align="center">An AI-Powered Learning Assistant for Students</h3>
+  <p align="center">
+    Upload PDFs • Generate Notes • Create Quizzes • Build Study Plans • Chat with AI
+  </p>
+</p>
 
 ---
 
-## 📖 Project Overview
+## 📖 Overview
 
-StudyForge AI is a modern web application built to enhance the learning experience of students. It combines Artificial Intelligence with an intuitive user interface, allowing users to upload study materials and receive AI-generated summaries, quizzes, explanations, and personalized study recommendations.
+StudyForge AI is a modern AI-powered learning platform that helps students study smarter. Users can upload PDFs, ask questions, generate summaries, create quizzes, and receive personalized study plans using Google's Gemini AI.
 
-The project focuses on making studying more interactive, efficient, and accessible.
+The project is designed with a clean, responsive interface and focuses on making learning faster, easier, and more interactive.
 
 ---
 
-## ✨ Key Features
+## ✨ Features
 
 - 📄 Upload and analyze PDF documents
-- 🤖 AI-powered study assistant using Google Gemini AI
-- 📝 Automatic notes summarization
-- ❓ AI-generated quizzes for self-assessment
-- 📅 Personalized study planning
-- 💬 Interactive AI chat workspace
-- 📚 Study history management
-- 📱 Fully responsive user interface
-- 🌙 Clean and modern design
+- 🤖 AI-powered question answering
+- 📝 Automatic notes generation
+- 📚 Smart study plan generator
+- ❓ Quiz generator
+- 💬 Interactive AI chat
+- 🔥 Firebase integration
+- 📱 Responsive design
+- 🌙 Modern UI
+- ⚡ Fast performance with Vite
 
 ---
 
-## 🛠️ Technologies Used
+## 🛠 Tech Stack
 
-### Frontend
-- React
-- TypeScript
-- Vite
-- Tailwind CSS
-
-### Backend & Services
-- Firebase
-- Google Gemini API
-- Express.js
-
-### Additional Libraries
-- React Router
-- jsPDF
-- PDF.js
-- Lucide React
+| Technology | Purpose |
+|------------|---------|
+| React | Frontend Framework |
+| TypeScript | Programming Language |
+| Vite | Build Tool |
+| Firebase | Backend & Database |
+| Google Gemini AI | Artificial Intelligence |
+| Tailwind CSS | Styling |
+| React Router | Navigation |
 
 ---
 
@@ -62,19 +51,19 @@ The project focuses on making studying more interactive, efficient, and accessib
 ```text
 StudyForge-AI/
 │
+├── public/
 ├── src/
 │   ├── components/
 │   ├── pages/
+│   ├── firebase/
 │   ├── services/
-│   ├── hooks/
 │   ├── utils/
-│   ├── types/
+│   ├── App.tsx
 │   └── main.tsx
 │
-├── public/
-├── index.html
 ├── package.json
 ├── vite.config.ts
+├── tsconfig.json
 └── README.md
 ```
 
@@ -82,77 +71,125 @@ StudyForge-AI/
 
 ## ⚙️ Installation
 
-Clone the repository
+### Clone Repository
 
 ```bash
 git clone https://github.com/messem254-alt/StudyForge-AI.git
 ```
 
-Navigate to the project folder
+### Navigate
 
 ```bash
 cd StudyForge-AI
 ```
 
-Install dependencies
+### Install Dependencies
 
 ```bash
 npm install
 ```
 
-Create a `.env` file and add your Gemini API Key
-
-```env
-GEMINI_API_KEY=YOUR_API_KEY
-```
-
-Run the development server
+### Run Development Server
 
 ```bash
 npm run dev
 ```
 
----
+### Build Project
 
-## 📸 Application Modules
-
-- Home Page
-- AI Workspace
-- PDF Upload
-- Notes Summarization
-- Quiz Generator
-- Study Planner
-- History
-- About Section
+```bash
+npm run build
+```
 
 ---
 
-## 🎯 Project Objectives
+## 🔑 Environment Variables
 
-- Improve students' learning experience
-- Reduce study time using AI
-- Generate intelligent summaries
-- Help users practice with AI-generated quizzes
-- Organize study materials efficiently
+Create a `.env` file in the project root.
+
+```env
+VITE_FIREBASE_API_KEY=YOUR_API_KEY
+VITE_FIREBASE_AUTH_DOMAIN=YOUR_AUTH_DOMAIN
+VITE_FIREBASE_PROJECT_ID=YOUR_PROJECT_ID
+VITE_FIREBASE_STORAGE_BUCKET=YOUR_STORAGE_BUCKET
+VITE_FIREBASE_MESSAGING_SENDER_ID=YOUR_SENDER_ID
+VITE_FIREBASE_APP_ID=YOUR_APP_ID
+
+VITE_GEMINI_API_KEY=YOUR_GEMINI_API_KEY
+```
 
 ---
 
-## 🔒 Security
+## 📸 Screenshots
 
-API keys and sensitive credentials are stored using environment variables and are not included in the repository.
+### 🏠 Home Page
+
+
+<img width="1366" height="768" alt="Screenshot 2026-07-26 083443" src="https://github.com/user-attachments/assets/58c1df8e-022d-489a-8a5b-f4252f5d2291" />
+
+<img width="414" height="499" alt="Screenshot 2026-07-26 083554" src="https://github.com/user-attachments/assets/41020d1f-7cda-4dc9-95fe-465262ce502b" />
+
 
 ---
 
-## 📈 Future Improvements
+### 🤖 AI Workspace
 
-- User Authentication
-- Cloud Database Integration
-- Flashcard Generation
+
+_<img width="424" height="625" alt="Screenshot 2026-07-26 083651" src="https://github.com/user-attachments/assets/e8220808-2f35-420f-92ec-d9ee23709fe5" />
+
+
+---
+
+### 📄 PDF Upload
+
+
+_<img width="1366" height="768" alt="Screenshot 2026-07-26 083748" src="https://github.com/user-attachments/assets/37d7da79-b2b6-44b3-85fe-2c7e94cb5bf8" />
+
+
+---
+
+### 📚 Study Planner
+
+
+_<img width="1366" height="768" alt="Screenshot 2026-07-26 083916" src="https://github.com/user-attachments/assets/64ae772d-b073-4c77-9823-76816503a878" />
+
+---
+
+## 🌐 Live Demo
+
+**Netlify**
+
+https://6a657b0edaca1dcff9a1ae72--peppy-pastelito-01faef.netlify.app/
+
+---
+
+## 💻 GitHub Repository
+
+https://github.com/messem254-alt/StudyForge-AI
+
+---
+
+## 🚀 Future Improvements
+
+- Authentication
+- Dark/Light Theme
+- Cloud Storage
+- AI Chat History
 - Voice Assistant
 - Multi-language Support
-- Dark Mode
-- Progress Analytics
-- Mobile Application
+- Performance Optimization
+
+---
+
+## 🤝 Contributing
+
+Contributions are welcome!
+
+1. Fork the repository
+2. Create your feature branch
+3. Commit your changes
+4. Push to your branch
+5. Open a Pull Request
 
 ---
 
@@ -162,8 +199,20 @@ API keys and sensitive credentials are stored using environment variables and ar
 
 BS Computer Science Student
 
+GitHub:
+
+https://github.com/messem254-alt
+
 ---
 
 ## 📄 License
 
-This project is created for educational and learning purposes.
+This project is licensed under the MIT License.
+
+---
+
+## ⭐ Support
+
+If you like this project, please consider giving it a ⭐ on GitHub.
+
+Your support motivates future improvements!
